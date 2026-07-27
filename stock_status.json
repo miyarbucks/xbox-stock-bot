@@ -5,10 +5,10 @@
   },
   "https://www.microsoft.com/ja-jp/store/configure/Xbox-Series-S-1-TB-white/8r02lkf9q26r": {
     "name": "Xbox Series S – 1 TB (ホワイト)",
-    "out_of_stock": true
+    "out_of_stock": false
   },
   "https://www.microsoft.com/ja-jp/store/configure/Xbox-Series-X-1TB-white/8z1l85h2g116": {
     "name": "Xbox Series X – 1 TB デジタル エディション (ホワイト)",
-    "out_of_stock": true
+    "out_of_stock": false
   }
 }
